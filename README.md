@@ -59,4 +59,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Please add tests for behaviour changes a
 MIT. See [LICENSE](LICENSE).
 
 ## Author
-Created and maintained by **YOUR NAME**. Replace this placeholder with your name and your GitHub profile after creating your repository.
+Created and maintained by MOHAMMED UZAIR AKMAL. Replace this placeholder with your name and your GitHub profile after creating your repository.
